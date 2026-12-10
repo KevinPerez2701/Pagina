@@ -13,9 +13,9 @@ function showMessage(message) {
 copyButton?.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(window.location.href);
-    showMessage('Enlace copiado.');
+    showMessage('Link copied.');
   } catch {
-    showMessage('No se pudo copiar automaticamente.');
+    showMessage('Could not copy the link.');
   }
 });
 
@@ -149,13 +149,13 @@ function initializeCarousel(config) {
 
   const dotsNode = document.createElement('div');
   dotsNode.className = 'carousel-dots';
-  dotsNode.setAttribute('aria-label', 'Navegacion de diapositivas');
+  dotsNode.setAttribute('aria-label', 'Slide navigation');
 
   const dots = slides.map((_, index) => {
     const dotButton = document.createElement('button');
     dotButton.className = 'carousel-dot';
     dotButton.type = 'button';
-    dotButton.setAttribute('aria-label', `Ir a elemento ${index + 1}`);
+    dotButton.setAttribute('aria-label', `Go to slide ${index + 1}`);
     dotButton.addEventListener('click', () => {
       activeSlideIndex = index;
       renderCarousel();
