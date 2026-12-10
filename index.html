@@ -34,6 +34,7 @@
         <span aria-hidden="true">⤴</span>
       </button>
 
+      <header class="profile">
       <picture>
         <source
           type="image/avif"
@@ -72,7 +73,9 @@
         <a role="listitem" href="mailto:kevinperez9a@gmail.com" class="btn gmail">Email</a>
         <a role="listitem" href="https://www.linkedin.com/in/kevinperez2701" target="_blank" rel="noopener noreferrer" class="btn linkedin">LinkedIn</a>
       </div>
+      </header>
 
+      <div class="content">
       <section class="panel" aria-label="Experience">
         <h2>Experience</h2>
         <ul>
@@ -194,7 +197,7 @@
             </button>
             <div class="aportes-content" id="aporte1Content" hidden>
               <p>Geospatial registry of fiber access points (NAPs), grouped by city and feeder.</p>
-              <h4 class="subitem-title">Screenshots</h4>
+              <h3 class="subitem-title">Screenshots</h3>
               <div class="carousel" id="feedersCarousel" aria-label="NAP screenshots">
                 <button class="carousel-control" id="feedersPrev" type="button" aria-label="Previous image">◀</button>
                 <div class="carousel-track">
@@ -299,7 +302,7 @@
               </div>
               <p class="carousel-status" id="feedersStatus" aria-live="polite">1 / 8</p>
 
-              <h4 class="subitem-title">Maps</h4>
+              <h3 class="subitem-title">Maps</h3>
               <div class="carousel" id="mapsCarousel" aria-label="Interactive maps">
                 <button class="carousel-control" id="mapsPrev" type="button" aria-label="Previous map">◀</button>
                 <div class="carousel-track">
@@ -504,6 +507,7 @@
           </article>
         </div>
       </section>
+      </div>
 
       <p id="status" class="status" aria-live="polite"></p>
     </main>
