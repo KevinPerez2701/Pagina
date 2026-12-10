@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Kevin Miguel Perez Cordero — Electronics Engineer and software developer (Python, Go) building geospatial tools for FTTH networks."
+      content="Kevin Miguel Perez Cordero, software engineer (Python, Go) on payments and e-commerce platforms, with a background in FTTH network engineering."
     />
-    <meta property="og:title" content="Kevin Miguel Perez Cordero | Software Developer" />
+    <meta property="og:title" content="Kevin Miguel Perez Cordero | Software Engineer" />
     <meta
       property="og:description"
-      content="Electronics Engineer building geospatial software and automation for FTTH networks."
+      content="Software engineer on payments and e-commerce platforms, with a background in FTTH network engineering."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="assets/avatar.svg" />
-    <title>Kevin Miguel Perez Cordero | Electronics Engineer &amp; Software Developer</title>
+    <title>Kevin Miguel Perez Cordero | Software Engineer</title>
     <link rel="preconnect" href="https://www.google.com" />
     <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://maps.googleapis.com" />
@@ -59,11 +59,11 @@
       </picture>
 
       <h1>Kevin Miguel Perez Cordero</h1>
-      <p class="role">Electronics Engineer | Software Developer | Geospatial &amp; FTTH Networks</p>
+      <p class="role">Software Engineer | Payments &amp; E-commerce | Electronics Engineer</p>
       <p class="intro">
-        3+ years designing FTTH networks and building the software behind them:
-        a nationwide geospatial asset registry, dashboards, data auditing and
-        documentation automation for field operations.
+        Software engineer on payments and e-commerce platforms, with 3+ years of
+        FTTH network engineering behind me. I build backends, data tools and the
+        automation around them, and I measure the result.
       </p>
 
       <div class="actions" role="list" aria-label="Contact">
@@ -78,21 +78,79 @@
       <div class="content">
       <section class="panel" aria-label="Experience">
         <h2>Experience</h2>
-        <ul>
-          <li>
-            <strong>Project Engineer, FTTH Networks</strong><br />
-            Corporación Telemic (Inter), Barquisimeto, Venezuela · 2022 – Present
-          </li>
-          <li>
-            Built a nationwide registry of fiber access points (NAPs), mapped by
-            city and feeder, used to plan and audit the network.
-          </li>
-          <li>
-            Developed internal tools (a feeder dashboard, a data auditor and a
-            splice-matrix generator) that automate technical documentation and
-            cut manual work.
-          </li>
-        </ul>
+
+        <div class="job">
+          <h3>Software Engineer · Trapyfy &amp; Niftipay</h3>
+          <p class="job-meta">E-commerce platform and payments gateway for merchants · Aug 2026 – Present</p>
+          <ul>
+            <li>
+              Built the chargeback and dispute workflow for the payments gateway (merchant dispute
+              centre, review rules, reserve deductions), with idempotent webhook handling so a
+              redelivered event is never charged twice.
+            </li>
+            <li>
+              Integrated a shipping carrier API end to end: labels, tracking, daily manifests,
+              refunds and returns, plus a reconciliation job that runs every 15 minutes.
+            </li>
+            <li>
+              Shipped privacy features: customer data erasure in a single transaction, account
+              deletion with retries and alerts, and scheduled retention jobs with a dry-run mode.
+            </li>
+            <li>
+              Reviewed API authorization across the platform and added a test that requires an
+              auth guard on every route; hardened two-factor login with backup codes and rate limits.
+            </li>
+            <li>
+              Built an "Ask AI" assistant for the public docs that answers from the site's own search
+              index, replies in the user's language and refuses off-topic or injected instructions.
+            </li>
+            <li>
+              Shipped fixes to the multi-tenant Telegram shopping bot in Python (FastAPI,
+              python-telegram-bot). Worked spec-first, with an independent review on every task and a
+              quality gate of 10,000+ automated tests.
+            </li>
+          </ul>
+          <p class="job-stack"><strong>Stack:</strong> TypeScript, Next.js, PostgreSQL, Python, Vercel</p>
+        </div>
+
+        <div class="job">
+          <h3>Web Developer · The 1010 Boys</h3>
+          <p class="job-meta">Online merch store (WooCommerce) · Sep 2026 – Present</p>
+          <ul>
+            <li>
+              Cut mobile Largest Contentful Paint from 20.4 s to 3.8 s and raised the mobile
+              PageSpeed score from 56 to 86, through CDN cache rules and image fixes.
+            </li>
+            <li>
+              Halved checkout time, from 11.4 s to 5.3 s, by moving CDN cache purges out of the
+              request path.
+            </li>
+            <li>
+              Built custom WooCommerce plugins (auctions that charge the winner automatically,
+              wholesale pricing, verified photo reviews) and locked the origin server so only the
+              CDN can reach it.
+            </li>
+            <li>
+              Built a Telegram bot on Cloudflare Workers for stock, shipping and sales reports.
+            </li>
+          </ul>
+          <p class="job-stack"><strong>Stack:</strong> PHP, WordPress, WooCommerce, MySQL, Cloudflare, Stripe</p>
+        </div>
+
+        <div class="job">
+          <h3>Project Engineer, FTTH Networks · Corporación Telemic (Inter)</h3>
+          <p class="job-meta">Internet service provider, Barquisimeto, Venezuela · 2022 – Present</p>
+          <ul>
+            <li>
+              Built a nationwide registry of fiber access points (NAPs), mapped by city and feeder,
+              used to plan and audit the network.
+            </li>
+            <li>
+              Developed internal tools (a feeder dashboard, a data auditor and a splice-matrix
+              generator) that automate technical documentation and cut manual work.
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section class="panel" aria-label="Skills">
@@ -101,6 +159,7 @@
           <li><strong>Languages:</strong> Python, Go, C#, SQL</li>
           <li><strong>Frameworks:</strong> .NET, Flutter</li>
           <li><strong>Databases:</strong> MySQL, SQL Server, MariaDB</li>
+          <li><strong>Cloud:</strong> Google Cloud Run, Firestore, Cloudflare Workers, Vercel</li>
           <li><strong>Geospatial:</strong> ArcGIS, Google Earth, AutoCAD</li>
           <li><strong>Networks:</strong> FTTH design and materials estimation</li>
         </ul>
