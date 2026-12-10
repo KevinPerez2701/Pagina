@@ -396,6 +396,10 @@ h1 {
   color: var(--muted);
 }
 
+.contribution-card p + p {
+  margin-top: 8px;
+}
+
 .contribution-media {
   min-height: 140px;
   border: 1px dashed #bfdbfe;
