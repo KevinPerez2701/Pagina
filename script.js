@@ -113,6 +113,8 @@ aporteToggles.forEach((toggleButton) => {
           }
         });
 
+        contentNode.querySelectorAll('[data-nap-map]').forEach(initNapMap);
+
         const contentImages = Array.from(contentNode.querySelectorAll('[data-pending-image]'));
         contentImages.forEach((imageNode) => {
           forceLoadImage(imageNode);
@@ -278,3 +280,50 @@ initializeCarousel({
   nextButtonId: 'feedersNext',
   statusId: 'feedersStatus',
 });
+
+// Anonymized NAP map: Leaflet loads only when the project is first opened.
+const BUFFER_COLORS = {
+  BLUE: '#3949ab', ORANGE: '#f57c00', GREEN: '#0f9d58', BROWN: '#795548',
+  SLATE: '#757575', WHITE: '#bdbdbd', RED: '#a52714',
+};
+let leafletReady;
+
+function loadLeaflet() {
+  leafletReady ??= new Promise((resolve, reject) => {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+    css.integrity = 'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';
+    css.crossOrigin = '';
+    const js = document.createElement('script');
+    js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+    js.integrity = 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';
+    js.crossOrigin = '';
+    js.onload = resolve;
+    js.onerror = reject;
+    document.head.append(css, js);
+  });
+  return leafletReady;
+}
+
+async function initNapMap(node) {
+  if (node.dataset.ready) {
+    return;
+  }
+  node.dataset.ready = 'true';
+  try {
+    const [, rows] = await Promise.all([loadLeaflet(), fetch('assets/nap-network.json').then((r) => r.json())]);
+    const map = L.map(node, { scrollWheelZoom: false });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    }).addTo(map);
+    const points = rows.map(([id, buffer, lat, lng]) =>
+      L.circleMarker([lat, lng], {
+        radius: 5, color: '#fff', weight: 1, fillColor: BUFFER_COLORS[buffer] || '#64748b', fillOpacity: 0.95,
+      }).bindTooltip(id));
+    map.fitBounds(L.featureGroup(points).addTo(map).getBounds(), { padding: [16, 16] });
+  } catch {
+    node.textContent = 'The map could not be loaded.';
+  }
+}

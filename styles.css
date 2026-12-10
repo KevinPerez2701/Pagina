@@ -355,17 +355,34 @@ h1 {
   overflow: hidden;
 }
 
-.map-wrap iframe {
-  display: block;
-  width: 100%;
-  min-height: 300px;
-  border: 0;
+.nap-map {
+  height: 380px;
+  background: #eef2f7;
 }
 
-/* Hide the My Maps title bar (map name and owner); Google's attribution at the bottom stays visible. */
-.map-wrap--cropped iframe {
-  height: 420px;
-  margin-top: -60px;
+.panel .nap-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.nap-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 5px;
+  border-radius: 50%;
+}
+
+.map-note {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
 }
 
 .contribution-card {
@@ -585,8 +602,8 @@ h1 {
     border-color: #d2e0f5;
   }
 
-  .map-wrap iframe {
-    min-height: 230px;
+  .nap-map {
+    height: 300px;
   }
 
   .status {

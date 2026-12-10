@@ -302,16 +302,19 @@
               <p class="carousel-status" id="feedersStatus" aria-live="polite">1 / 2</p>
 
               <h3 class="subitem-title">Map</h3>
-              <div class="map-wrap map-wrap--cropped">
-                <iframe
-                  src="https://www.google.com/maps/d/embed?mid=1FZF3aW-EViym_t-ZbmsP4bEBbR7jnu4&ehbc=2E312F"
-                  width="640"
-                  height="480"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                  title="NAPs grouped by fiber buffer"
-                ></iframe>
+              <div class="map-wrap">
+                <div class="nap-map" data-nap-map role="img" aria-label="Map of 281 fiber access points in Barquisimeto, colored by the fiber buffer that feeds them"></div>
               </div>
+              <ul class="nap-legend" aria-label="Fiber buffers">
+                <li><i style="background:#3949ab"></i>Blue</li>
+                <li><i style="background:#f57c00"></i>Orange</li>
+                <li><i style="background:#0f9d58"></i>Green</li>
+                <li><i style="background:#795548"></i>Brown</li>
+                <li><i style="background:#757575"></i>Slate</li>
+                <li><i style="background:#bdbdbd"></i>White</li>
+                <li><i style="background:#a52714"></i>Red</li>
+              </ul>
+              <p class="map-note">One cable of a network I designed, with NAPs grouped by fiber buffer. Positions are moved up to 10 m and names replaced.</p>
             </div>
           </article>
 
