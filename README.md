@@ -12,7 +12,7 @@ Public projects:
 
 Planned:
 
-- **NAP Locator with H3** (Go): upcoming learning project to explore Uber's H3 spatial index on anonymized FTTH network data.
+- **Test Project: Develop a NAP Locator with H3** (Go): planned project to practice and understand Uber's ecosystem, starting with its H3 spatial index on anonymized FTTH network data.
 
 Internal tools I built as a Project Engineer for FTTH networks (shown with screenshots):
 
