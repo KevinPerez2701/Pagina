@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Kevin Miguel Perez Cordero, software engineer (Python, Go) on payments and e-commerce platforms, with a background in FTTH network engineering."
+      content="Kevin Miguel Perez Cordero, software developer on payments and e-commerce platforms, with a background in FTTH network engineering."
     />
-    <meta property="og:title" content="Kevin Miguel Perez Cordero | Software Engineer" />
+    <meta property="og:title" content="Kevin Miguel Perez Cordero | Software Developer" />
     <meta
       property="og:description"
-      content="Software engineer on payments and e-commerce platforms, with a background in FTTH network engineering."
+      content="Software developer on payments and e-commerce platforms, with a background in FTTH network engineering."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="assets/avatar.svg" />
-    <title>Kevin Miguel Perez Cordero | Software Engineer</title>
+    <title>Kevin Miguel Perez Cordero | Software Developer</title>
     <link rel="preconnect" href="https://www.google.com" />
     <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://maps.googleapis.com" />
@@ -59,9 +59,9 @@
       </picture>
 
       <h1>Kevin Miguel Perez Cordero</h1>
-      <p class="role">Software Engineer | Payments &amp; E-commerce | Electronics Engineer</p>
+      <p class="role">Software Developer | Payments &amp; E-commerce | Electronics Engineer</p>
       <p class="intro">
-        Software engineer on payments and e-commerce platforms, with 3+ years of
+        Software developer on payments and e-commerce platforms, with 3+ years of
         FTTH network engineering behind me. I build backends, data tools and the
         automation around them, and I measure the result.
       </p>
@@ -80,7 +80,7 @@
         <h2>Experience</h2>
 
         <div class="job">
-          <h3>Software Engineer · Trapyfy &amp; Niftipay</h3>
+          <h3>Software Developer · Trapyfy &amp; Niftipay</h3>
           <p class="job-meta">E-commerce platform and payments gateway for merchants · Aug 2026 – Present</p>
           <ul>
             <li>
@@ -160,7 +160,7 @@
           <li><strong>Frameworks:</strong> .NET, Flutter</li>
           <li><strong>Databases:</strong> MySQL, SQL Server, MariaDB</li>
           <li><strong>Cloud:</strong> Google Cloud Run, Firestore, Cloudflare Workers, Vercel</li>
-          <li><strong>Geospatial:</strong> H3, ArcGIS, Google Earth, AutoCAD</li>
+          <li><strong>Geospatial:</strong> ArcGIS, Google Earth, AutoCAD</li>
           <li><strong>Networks:</strong> FTTH design and materials estimation</li>
         </ul>
       </section>
@@ -635,55 +635,27 @@
 
           <article class="cert-item">
             <button class="aportes-toggle" type="button" aria-expanded="false" aria-controls="aporte8Content">
-              <span>8. NAP Locator with H3 (Go)</span>
+              <span>8. NAP Locator with H3 (Planned)</span>
               <span class="toggle-arrow">▸</span>
             </button>
             <div class="aportes-content" id="aporte8Content" hidden>
               <div class="contribution-card">
-                <div class="contribution-media" data-image-shell>
-                  <picture>
-                    <source
-                      type="image/webp"
-                      srcset="assets/optimized/nap-locator-600.webp 600w, assets/optimized/nap-locator-1200.webp 1200w"
-                      sizes="(max-width: 760px) 88vw, 620px"
-                    />
-                    <img
-                      class="contribution-image"
-                      src="nap-locator.png"
-                      alt="Hexagon map of free fiber ports per H3 cell on an anonymized real network, with a query point and its nearest free access point"
-                      loading="lazy"
-                      decoding="async"
-                      data-pending-image
-                    />
-                  </picture>
-                  <span class="contribution-placeholder">Image unavailable</span>
-                </div>
                 <p>
-                  The question an FTTH installer asks before every install: which access point (NAP)
-                  with a free port is closest to this customer? It has the same shape as finding the
-                  closest available driver for a rider.
+                  <strong>Status:</strong> Planned learning project — next on my list to understand
+                  how Uber's H3 hexagonal spatial index works in practice.
                 </p>
                 <p>
-                  A Go service indexes every NAP by its cell in Uber's H3 hexagonal grid and searches
-                  outward ring by ring. Before each ring it computes how close that ring could possibly
-                  be, so a NAP just across a cell edge is never missed. A property test checks 1,500
-                  random queries against a scan of every NAP, and port updates are safe under concurrent
-                  queries (tested with the race detector).
+                  The idea comes from a question FTTH installers ask before every install: which
+                  fiber access point (NAP) with a free port is closest to a customer? It has a
+                  similar shape to matching a rider with the nearest available driver.
                 </p>
                 <p>
-                  The map uses the layout of a real FTTH network I designed in Barquisimeto: 281 NAPs fed
-                  by 7 fiber buffers, each point moved up to 10 m and renamed, with simulated free ports.
-                  On 100,000 random NAPs a query takes about 9 µs, against 1.4 ms for a full scan.
+                  I plan to build it in Go, indexing an anonymized version of my FTTH network
+                  coordinates into H3 cells, trying out ring-by-ring neighbor lookups, and seeing
+                  firsthand how cell resolution and boundary cases behave compared to a
+                  straightforward distance scan.
                 </p>
-                <p><strong>Stack:</strong> Go, H3, Python, Docker, Google Cloud Run</p>
-                <div class="aportes-actions">
-                  <a class="btn" href="https://github.com/KevinPerez2701/nap-locator-h3" target="_blank" rel="noopener noreferrer">
-                    View code on GitHub
-                  </a>
-                  <a class="btn" href="https://nap-locator-h3-1065826013549.us-central1.run.app/" target="_blank" rel="noopener noreferrer">
-                    Try the live map
-                  </a>
-                </div>
+                <p><strong>Planned stack:</strong> Go, Uber H3</p>
               </div>
             </div>
           </article>
