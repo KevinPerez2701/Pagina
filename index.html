@@ -160,7 +160,7 @@
           <li><strong>Frameworks:</strong> .NET, Flutter</li>
           <li><strong>Databases:</strong> MySQL, SQL Server, MariaDB</li>
           <li><strong>Cloud:</strong> Google Cloud Run, Firestore, Cloudflare Workers, Vercel</li>
-          <li><strong>Geospatial:</strong> ArcGIS, Google Earth, AutoCAD</li>
+          <li><strong>Geospatial:</strong> H3, ArcGIS, Google Earth, AutoCAD</li>
           <li><strong>Networks:</strong> FTTH design and materials estimation</li>
         </ul>
       </section>
@@ -624,6 +624,57 @@
                 <div class="aportes-actions">
                   <a class="btn" href="https://github.com/KevinPerez2701/MapaniApp" target="_blank" rel="noopener noreferrer">
                     View code on GitHub (2022)
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-item">
+            <button class="aportes-toggle" type="button" aria-expanded="false" aria-controls="aporte8Content">
+              <span>8. NAP Locator with H3 (Go)</span>
+              <span class="toggle-arrow">▸</span>
+            </button>
+            <div class="aportes-content" id="aporte8Content" hidden>
+              <div class="contribution-card">
+                <div class="contribution-media" data-image-shell>
+                  <picture>
+                    <source
+                      type="image/webp"
+                      srcset="assets/optimized/nap-locator-600.webp 600w, assets/optimized/nap-locator-1200.webp 1200w"
+                      sizes="(max-width: 760px) 88vw, 620px"
+                    />
+                    <img
+                      class="contribution-image"
+                      src="nap-locator.png"
+                      alt="Hexagon map of free fiber ports per H3 cell on synthetic data, with a query point and its nearest free access point"
+                      loading="lazy"
+                      decoding="async"
+                      data-pending-image
+                    />
+                  </picture>
+                  <span class="contribution-placeholder">Image unavailable</span>
+                </div>
+                <p>
+                  The question an FTTH installer asks before every install: which access point (NAP)
+                  with a free port is closest to this customer? It has the same shape as finding the
+                  closest available driver for a rider.
+                </p>
+                <p>
+                  A Go service indexes every NAP by its cell in Uber's H3 hexagonal grid and searches
+                  outward ring by ring. Before each ring it computes how close that ring could possibly
+                  be, so a NAP just across a cell edge is never missed. A property test checks 1,500
+                  random queries against a scan of every NAP, and port updates are safe under concurrent
+                  queries (tested with the race detector).
+                </p>
+                <p>
+                  On 100,000 NAPs a query takes about 9 µs, against 1.4 ms for a full scan. The data is
+                  synthetic, generated around Barquisimeto by a small Python script.
+                </p>
+                <p><strong>Stack:</strong> Go, H3, Python, Docker (Cloud Run ready)</p>
+                <div class="aportes-actions">
+                  <a class="btn" href="https://github.com/KevinPerez2701/nap-locator-h3" target="_blank" rel="noopener noreferrer">
+                    View code on GitHub
                   </a>
                 </div>
               </div>
