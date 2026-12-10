@@ -542,9 +542,15 @@
                 <p>
                   Behind it is a Python function on Google Cloud Run. It tries several rate sources in
                   order and falls back to the next one when a source fails. It prices USDT as the average
-                  of the top five Binance P2P offers, and stores the latest rates in Firestore.
+                  of the first five Binance P2P sell offers (what you pay to buy USDT), and stores the
+                  latest rates in Firestore.
                 </p>
                 <p><strong>Stack:</strong> Flutter (Dart), Python, Google Cloud Run, Firestore</p>
+                <div class="aportes-actions">
+                  <a class="btn" href="https://github.com/KevinPerez2701/bcv-exchange-rate" target="_blank" rel="noopener noreferrer">
+                    View code on GitHub
+                  </a>
+                </div>
               </div>
             </div>
           </article>
