@@ -536,10 +536,15 @@
                   was full of ads, so I built my own Android app, and used it to learn Flutter.
                 </p>
                 <p>
-                  It shows the current rate for the dollar, the euro, USDT and TodoTicket, converts
-                  both ways between that currency and bolívars, and copies any figure with one tap.
+                  The app converts both ways between bolívars and the dollar, the euro or USDT, works out
+                  TodoTicket payments after the card's fee, and copies any figure with one tap.
                 </p>
-                <p><strong>Stack:</strong> Flutter (Dart)</p>
+                <p>
+                  Behind it is a Python function on Google Cloud Run. It tries several rate sources in
+                  order and falls back to the next one when a source fails. It prices USDT as the average
+                  of the top five Binance P2P offers, and stores the latest rates in Firestore.
+                </p>
+                <p><strong>Stack:</strong> Flutter (Dart), Python, Google Cloud Run, Firestore</p>
               </div>
             </div>
           </article>
