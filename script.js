@@ -278,12 +278,3 @@ initializeCarousel({
   nextButtonId: 'feedersNext',
   statusId: 'feedersStatus',
 });
-
-initializeCarousel({
-  carouselId: 'mapsCarousel',
-  slideSelector: '[data-carousel-slide="maps"]',
-  prevButtonId: 'mapsPrev',
-  nextButtonId: 'mapsNext',
-  statusId: 'mapsStatus',
-  preloadAllMediaOnOpen: true,
-});

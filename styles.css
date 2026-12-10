@@ -362,6 +362,12 @@ h1 {
   border: 0;
 }
 
+/* Hide the My Maps title bar (map name and owner); Google's attribution at the bottom stays visible. */
+.map-wrap--cropped iframe {
+  height: 420px;
+  margin-top: -60px;
+}
+
 .contribution-card {
   border: 1px solid var(--line);
   border-radius: 12px;
