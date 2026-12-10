@@ -647,7 +647,7 @@
                     <img
                       class="contribution-image"
                       src="nap-locator.png"
-                      alt="Hexagon map of free fiber ports per H3 cell on synthetic data, with a query point and its nearest free access point"
+                      alt="Hexagon map of free fiber ports per H3 cell on an anonymized real network, with a query point and its nearest free access point"
                       loading="lazy"
                       decoding="async"
                       data-pending-image
@@ -668,8 +668,9 @@
                   queries (tested with the race detector).
                 </p>
                 <p>
-                  On 100,000 NAPs a query takes about 9 µs, against 1.4 ms for a full scan. The data is
-                  synthetic, generated around Barquisimeto by a small Python script.
+                  The map uses the layout of a real FTTH network I designed in Barquisimeto: 281 NAPs fed
+                  by 7 fiber buffers, each point moved up to 10 m and renamed, with simulated free ports.
+                  On 100,000 random NAPs a query takes about 9 µs, against 1.4 ms for a full scan.
                 </p>
                 <p><strong>Stack:</strong> Go, H3, Python, Docker, Google Cloud Run</p>
                 <div class="aportes-actions">
