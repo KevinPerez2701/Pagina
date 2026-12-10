@@ -404,6 +404,10 @@ h1 {
   height: auto;
 }
 
+.contribution-placeholder {
+  padding: 12px 16px;
+}
+
 .contribution-media.is-ready {
   border-style: solid;
   background: #fff;
