@@ -548,6 +548,24 @@
             </button>
             <div class="aportes-content" id="aporte5Content" hidden>
               <div class="contribution-card">
+                <div class="contribution-media" data-image-shell>
+                  <picture>
+                    <source
+                      type="image/webp"
+                      srcset="assets/optimized/stock-bot-alerts-360.webp 360w, assets/optimized/stock-bot-alerts-712.webp 712w"
+                      sizes="(max-width: 760px) 88vw, 340px"
+                    />
+                    <img
+                      class="contribution-image"
+                      src="stock-bot-alerts.png"
+                      alt="Telegram alerts from the bot listing stores with stock, units and address"
+                      loading="lazy"
+                      decoding="async"
+                      data-pending-image
+                    />
+                  </picture>
+                  <span class="contribution-placeholder">Image unavailable</span>
+                </div>
                 <p>
                   Personal project. Watches stock at Farmatodo, a Venezuelan pharmacy chain, and
                   sends a Telegram alert when a nearby store has a promo combo in stock: the
@@ -558,7 +576,8 @@
                   availability API, pulling the anonymous session token from the site's JavaScript
                   bundle automatically. It alerts only when a store becomes available, never twice for
                   the same one, and runs every 2 minutes on a free Cloudflare Workers cron with
-                  invite-only subscribers.
+                  invite-only subscribers. Later I made the product and cities configurable and pointed
+                  it at another promo; the screenshot shows those alerts.
                 </p>
                 <p><strong>Stack:</strong> Python, requests, Selenium, Cloudflare Workers + KV, Telegram Bot API</p>
               </div>
